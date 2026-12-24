@@ -2,25 +2,25 @@
 cask "station" do
   binary "station", target: "spanwire"
 
-  version "0.13.0"
+  version "0.13.1"
 
   on_macos do
     on_arm do
-      sha256 "306028573d5ae7dcaecabe6219fbf882280d6337761709135114423f9979dc73"
+      sha256 "4f67ff9774ac3bdc240550db69c012e212c0a5b8cb7a5f6f68088cc428653023"
       url "https://github.com/Spanwire/station/releases/download/v#{version}/station_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3ad4102465bce1286f990fd535400ac79d3d92f1fa5e827cd9d9462ea2d3c143"
+      sha256 "1d1ff645377e71c5c0727b04528d1d1445276eb4dd49c0371610a9c191ea7052"
       url "https://github.com/Spanwire/station/releases/download/v#{version}/station_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6bc8d350e76ea919064badb39046687cf8c5916f0cebc9f3f658b1bedee275a9"
+      sha256 "ddeadbc9059d786a3cdf9e83bca309746abc973a594270c023d534607d2d8b7d"
       url "https://github.com/Spanwire/station/releases/download/v#{version}/station_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9e544e3d53ea1806e66117b1c0130acebfb4448b28c40048226a46c8dc98705b"
+      sha256 "80a5b3055000dd6db76204f62dc0e91174f7fc664dfa17f929958e2e27357715"
       url "https://github.com/Spanwire/station/releases/download/v#{version}/station_#{version}_linux_amd64.tar.gz"
     end
   end
